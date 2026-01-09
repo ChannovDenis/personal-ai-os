@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "perplexity": {
+      "command": "npx",
+      "args": ["-y", "@anthropics/perplexity-mcp"],
+      "env": {
+        "PERPLEXITY_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@anthropics/github-mcp"],
+      "env": {
+        "GITHUB_TOKEN": "YOUR_TOKEN"
+      }
+    }
+  },
+  "hooks": {
+    "postTaskComplete": "scripts/log-task.sh",
+    "dailyReview": "scripts/self-improve.sh"
+  }
+}
